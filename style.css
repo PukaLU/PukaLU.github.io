@@ -70,6 +70,16 @@ h1 em { font-style: normal; color: var(--gold); }
 @keyframes float { 50% { transform: translateY(-10px) rotate(-2deg); } }
 @media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding-block: 48px 32px; } .hero-art { order: -1; width: 180px; } }
 
+/* fundalul cu raze din iconița jocului */
+.rays { background: linear-gradient(180deg, transparent 70%, var(--bg)), url(orbita/img/raze.jpg) 60% 40% / cover; }
+.rays .lead { color: #f0eaff; }
+.rays .eyebrow { color: #fff; }
+.rays h1 em { color: #ffd84d; }
+.hero-mascot { width: min(430px, 80vw); }
+.hero-mascot img { filter: drop-shadow(0 18px 0 #17104f44); }
+@media (max-width: 760px) { .hero-mascot { width: 270px; } .rays { background-position: 0 0, 82% 40%; } }
+.rays .btn-ghost { background: #17104fcc; border-color: #ffffff55; }
+
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border-radius: 999px; font: 700 16px/1 var(--display); text-decoration: none; border: 0; cursor: pointer; }
 .btn-main { background: var(--mint); color: var(--bg); }
 .btn-ghost { color: var(--ink); border: 1px solid var(--line); background: color-mix(in srgb, var(--bg-2) 60%, transparent); }
@@ -118,7 +128,7 @@ h2 { margin: 0 0 8px; font: 800 clamp(26px, 4vw, 36px)/1.15 var(--display); lett
 .trailer-frame { width: 100%; max-width: 300px; justify-self: center; }
 .trailer-frame video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; border: 1px solid var(--line); background: #000; box-shadow: 0 20px 60px -20px #7cf3e055; }
 .gallery { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
-.gallery img { width: 200px; flex: none; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; }
+.gallery img { width: 230px; flex: none; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; }
 .steps { margin: 0; padding-left: 22px; color: var(--muted); }
 .steps li { margin-bottom: 8px; }
 .prose { max-width: 70ch; }
