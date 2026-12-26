@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strigoi Hollow: Hold Till Dawn · PukaLu Games</title>
+<meta name="description" content="Build your camp by day and guard the fire from the strigoi for 21 nights. A survival game based on Romanian folklore, coming soon to Android.">
+<meta name="theme-color" content="#0a1a33">
+<meta property="og:title" content="Strigoi Hollow: Hold Till Dawn">
+<meta property="og:description" content="Build your camp by day. Guard the fire from the strigoi for 21 nights. Coming soon to Android.">
+<meta property="og:image" content="https://pukalu.github.io/strigoi-hollow/img/og.jpg">
+<meta property="og:url" content="https://pukalu.github.io/strigoi-hollow/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="font/alegreya-latin-800-normal.woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script>try{var l=localStorage.getItem('pukalu-lang');if(l!=='ro'&&l!=='en')l=/^ro/i.test(navigator.language)?'ro':'en';document.documentElement.dataset.lang=document.documentElement.lang=l}catch(e){}</script>
+</head>
+<body>
+<header class="sus">
+  <a class="inapoi" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>PukaLu Games</a>
+  <button class="limba" type="button">RO</button>
+</header>
+
+<main>
+  <section class="erou">
+    <canvas id="scena" role="img" aria-label="A boy with a cudgel guards a fire at night while strigoi close in from the forest"></canvas>
+    <div class="titlu">
+      <h1>Strigoi Hollow <small>Hold Till Dawn</small></h1>
+      <p><span class="en">Build your camp by day. Guard the fire from the strigoi for 21 nights.</span><span class="ro">Ziua îți ridici tabăra. Noaptea aperi focul de strigoi. Sunt 21 de nopți.</span></p>
+      <b class="stadiu"><span class="en">Coming soon to Google Play</span><span class="ro">În curând în Google Play</span></b>
+    </div>
+    <button class="lemn" type="button"><svg viewBox="0 0 44 24" aria-hidden="true"><rect x="2" y="5" width="40" height="14" rx="7" fill="#7a4a2a" stroke="#2a1410" stroke-width="2.500"/><ellipse cx="36" cy="12" rx="4.500" ry="6" fill="#f0c08a" stroke="#2a1410" stroke-width="2"/></svg><span class="en">Throw wood on the fire</span><span class="ro">Aruncă un lemn pe foc</span></button>
+  </section>
+
+  <section class="ziua brazi">
+    <div class="lat doua">
+      <div>
+        <h2><span class="en">By day, you prepare</span><span class="ro">Ziua te pregătești</span></h2>
+        <p><span class="en">Chop wood, break stone, pick herbs, fish and hunt. Make an axe, a cudgel, traps and ember pots at your workbench.</span><span class="ro">Tai lemne, spargi piatră, culegi leacuri, pescuiești și vânezi. La masa de lucru îți faci topor, măciucă, capcane și oale cu jar.</span></p>
+        <p><span class="en">Your camp starts as a fire and a tent. Then it becomes a dugout, and then a log cabin.</span><span class="ro">Tabăra începe cu un foc și un cort. Apoi devine bordei, apoi cabană.</span></p>
+      </div>
+      <video data-clip="cabana" width="960" height="540" muted loop playsinline preload="none" poster="img/cabana.webp"></video>
+    </div>
+  </section>
+
+  <section class="noaptea brazi">
+    <div class="lat doua invers">
+      <div>
+        <h2><span class="en">At night, they come</span><span class="ro">Noaptea vin ei</span></h2>
+        <p><span class="en">Strigoi break through the gates and smother the fire. Stand close, strike when they raise their arms and throw wood on the flames before they die out.</span><span class="ro">Strigoii sparg porțile și înăbușă focul. Stai aproape, lovești când ridică brațele și pui lemne pe foc înainte să se stingă.</span></p>
+        <p><span class="en">If you make it to dawn, you pick one of three gifts.</span><span class="ro">Dacă reziști până în zori, alegi unul din trei daruri.</span></p>
+      </div>
+      <video data-clip="lupta" width="960" height="540" muted loop playsinline preload="none" poster="img/lupta.webp"></video>
+    </div>
+  </section>
+
+  <section class="faptura">
+    <div class="lat"><h2><span class="en">Creatures from Romanian folklore</span><span class="ro">Făpturi din poveștile românești</span></h2></div>
+    <div class="fapturi">
+      <figure><video data-clip="iarna" width="960" height="540" muted loop playsinline preload="none" poster="img/iarna.webp"></video><figcaption><h3><span class="en">Werewolves</span><span class="ro">Vârcolacii</span></h3><p><span class="en">They leap at you out of the snow.</span><span class="ro">Sar la tine din zăpadă.</span></p></figcaption></figure>
+      <figure><video data-clip="iele" width="960" height="540" muted loop playsinline preload="none" poster="img/iele.webp"></video><figcaption><h3><span class="en">The iele</span><span class="ro">Ielele</span></h3><p><span class="en">They dance in white. Garlic keeps you safe from them.</span><span class="ro">Dansează în alb. De ele te apără usturoiul.</span></p></figcaption></figure>
+      <figure><video data-clip="capcaun" width="960" height="540" muted loop playsinline preload="none" poster="img/capcaun.webp"></video><figcaption><h3><span class="en">The Căpcăun</span><span class="ro">Căpcăunul</span></h3><p><span class="en">A giant with a club. Step back when he raises it.</span><span class="ro">Un uriaș cu bâtă. Când o ridică, te dai înapoi.</span></p></figcaption></figure>
+      <figure><div class="taie"><img class="viu" src="img/vocea.webp" alt="" width="960" height="540" loading="lazy"></div><figcaption><h3><span class="en">The voice</span><span class="ro">Vocea</span></h3><p><span class="en">It sounds like someone you love. Stay by the fire.</span><span class="ro">Seamănă cu a cuiva drag. Rămâi lângă foc.</span></p></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="prieteni brazi">
+    <div class="lat">
+      <h2><span class="en">You are not alone</span><span class="ro">Nu ești singur</span></h2>
+      <p><span class="en">Ana and Toma stand guard where you ask them to: at a gate, by the fire or next to you. Grivei, your dog, barks toward the side the strigoi come from.</span><span class="ro">Ana și Toma stau de pază unde le spui tu: la o poartă, la foc sau lângă tine. Grivei, câinele tău, latră spre partea din care vin strigoii.</span></p>
+      <div class="chipuri">
+        <figure><img src="img/ana.webp" alt="" loading="lazy" height="620"><figcaption><h3>Ana</h3><p><span class="en">The archer. You find her hurt in the forest.</span><span class="ro">Arcașa. O găsești rănită în pădure.</span></p></figcaption></figure>
+        <figure><img src="img/toma.webp" alt="" loading="lazy" height="620"><figcaption><h3>Toma</h3><p><span class="en">The craftsman. They scattered his tools all over the forest.</span><span class="ro">Meșterul. I-au împrăștiat sculele prin toată pădurea.</span></p></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="anotimpuri">
+    <div class="poze"><img src="img/an-0.webp" alt="" class="on" width="1600" height="900" loading="lazy"><img src="img/an-1.webp" alt="" width="1600" height="900" loading="lazy"><img src="img/an-2.webp" alt="" width="1600" height="900" loading="lazy"><img src="img/an-3.webp" alt="" width="1600" height="900" loading="lazy"><canvas id="cade" aria-hidden="true"></canvas></div>
+    <div class="lat">
+      <h2><span class="en">Four seasons</span><span class="ro">Patru anotimpuri</span></h2>
+      <p><span class="en">No herbs grow in winter, so save some.</span><span class="ro">Iarna nu cresc leacuri, așa că pui deoparte.</span></p>
+      <div class="alege">
+        <button type="button" aria-pressed="true"><span class="en">Spring</span><span class="ro">Primăvara</span></button><button type="button" aria-pressed="false"><span class="en">Summer</span><span class="ro">Vara</span></button><button type="button" aria-pressed="false"><span class="en">Autumn</span><span class="ro">Toamna</span></button><button type="button" aria-pressed="false"><span class="en">Winter</span><span class="ro">Iarna</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="zorii">
+    <div class="soare" aria-hidden="true"></div>
+    <div class="lat">
+      <h2><span class="en">Can you hold till dawn?</span><span class="ro">Ții focul aprins până în zori?</span></h2>
+      <p><span class="en">Next to the old hearth stands a trunk with twenty-one notches, one for each night.</span><span class="ro">Lângă vatra veche e un trunchi cu douăzeci și una de crestături, una pentru fiecare noapte.</span></p>
+      <div class="raboj" aria-hidden="true"></div>
+      <p><span class="en">The game is coming soon to Google Play. Until then, you can follow it here:</span><span class="ro">Jocul apare în curând în Google Play. Până atunci îl poți urmări aici:</span></p>
+      <div class="linkuri"><a href="https://www.youtube.com/@pukalugames" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@pukalugames" target="_blank" rel="noopener">TikTok</a><a href="mailto:pukaluorbito@gmail.com">pukaluorbito@gmail.com</a></div>
+    </div>
+    <footer class="lat"><span>© 2026 PukaLu Games</span><a href="../"><span class="en">Back to all games</span><span class="ro">Înapoi la toate jocurile</span></a></footer>
+  </section>
+</main>
+<script src="scena.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PukaLu Games</title>
+<meta name="description" content="PukaLu Games makes small games for Android phones. Home of Orbita and Strigoi Hollow.">
+<meta name="theme-color" content="#1a2380">
+<meta property="og:title" content="PukaLu Games">
+<meta property="og:description" content="Small games, made with care. Home of Orbita and Strigoi Hollow.">
+<meta property="og:image" content="https://pukalu.github.io/assets/og.jpg">
+<meta property="og:url" content="https://pukalu.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="acasa/font/unbounded-latin-800-normal.woff2" crossorigin>
+<link rel="stylesheet" href="acasa/acasa.css">
+<script>try{var l=localStorage.getItem('pukalu-lang');if(l!=='ro'&&l!=='en')l=/^ro/i.test(navigator.language)?'ro':'en';document.documentElement.dataset.lang=document.documentElement.lang=l}catch(e){}</script>
+</head>
+<body>
+<canvas id="cer" aria-hidden="true"></canvas>
+<button class="limba" type="button">RO</button>
+
+<main>
+  <section class="studio">
+    <div class="text">
+      <h1>PukaLu <span>Games</span></h1>
+      <p class="motto"><span class="en">Small games, made with care.</span><span class="ro">Jocuri mici, făcute cu grijă.</span></p>
+      <p><span class="en">PukaLu Games is a studio that makes games for Android phones. One you play with a single finger, for a minute. The other keeps you by the fire for 21 nights.</span><span class="ro">PukaLu Games e un studio care face jocuri pentru telefoane cu Android. Pe unul îl joci cu un deget, un minut. Celălalt te ține lângă foc 21 de nopți.</span></p>
+      <a class="buton" href="#games"><span class="en">See the games</span><span class="ro">Vezi jocurile</span></a>
+    </div>
+    <div class="sistem" aria-hidden="true"></div>
+  </section>
+
+  <section class="jocuri" id="games">
+    <article>
+      <h2><span class="en">Out now</span><span class="ro">Lansat</span></h2>
+      <p><span class="en">Orbita is on Google Play. A ball circles a ring and one tap flips its direction.</span><span class="ro">Orbita e în Google Play. O bilă se învârte pe un cerc, iar o atingere îi schimbă sensul.</span></p>
+      <a class="poarta orbita" href="orbita/">
+        <span class="raze"></span><span class="cerc"><i><img src="acasa/img/stea.webp" alt=""></i><i><img src="acasa/img/romb.webp" alt=""></i><i><img src="acasa/img/romb.webp" alt=""></i></span><img class="bila" src="acasa/img/bila.webp" alt="">
+        <strong>Orbita</strong><b><span class="en">Go to Orbita</span><span class="ro">Intră în Orbita</span></b>
+      </a>
+    </article>
+    <article>
+      <h2><span class="en">In the works</span><span class="ro">În lucru</span></h2>
+      <p><span class="en">Strigoi Hollow is coming soon. By day you build your camp, by night you guard the fire.</span><span class="ro">Strigoi Hollow apare în curând. Ziua îți ridici tabăra, noaptea aperi focul.</span></p>
+      <a class="poarta hollow" href="strigoi-hollow/">
+        <canvas id="foc"></canvas>
+        <strong>Strigoi Hollow</strong><b><span class="en">Go to Strigoi Hollow</span><span class="ro">Intră în Strigoi Hollow</span></b>
+      </a>
+    </article>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2><span class="en">Write to us</span><span class="ro">Scrie-ne</span></h2>
+    <p><span class="en">Ideas, bugs, opinions or press:</span><span class="ro">Idei, greșeli găsite, păreri sau presă:</span> <a href="mailto:pukaluorbito@gmail.com">pukaluorbito@gmail.com</a></p>
+    <p><span class="en">Clips from the games:</span><span class="ro">Clipuri din jocuri:</span> <a href="https://www.youtube.com/@pukalugames" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@pukalugames" target="_blank" rel="noopener">TikTok</a></p>
+  </section>
+</main>
+<footer><span>© 2026 PukaLu Games</span><a href="orbita/privacy/"><span class="en">Orbita privacy policy</span><span class="ro">Confidențialitate Orbita</span></a></footer>
+<script src="strigoi-hollow/scena.js"></script>
+<script src="acasa/acasa.js"></script>
+</body>
+</html>
